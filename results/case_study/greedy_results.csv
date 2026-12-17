@@ -1,0 +1,6 @@
+Instance,Timestamp,Method,Objective,Rewarded_HR_visits,HR_full_K,Nodes_Covered,Nodes_Visited,Total_Nodes,Distance,V_max,Time_s,Iterations,Seed
+koyceğız_ula_forest_v8,20261204_100600,Greedy,153563.67,33,11,55,38,55,436.3,6,0.02,0,1
+koyceğız_ula_forest_v8,20261204_100704,Greedy,153563.67,33,11,55,38,55,436.3,6,0.02,0,2
+koyceğız_ula_forest_v8,20261204_100756,Greedy,153563.67,33,11,55,38,55,436.3,6,0.02,0,3
+koyceğız_ula_forest_v8,20261204_100925,Greedy,153563.67,33,11,55,38,55,436.3,6,0.02,0,4
+koyceğız_ula_forest_v8,20261204_101050,Greedy,153563.67,33,11,55,38,55,436.3,6,0.02,0,5

@@ -1,0 +1,24 @@
+Instance n100_inst3: 100 task nodes (20 HR), V_max=7, B=300
+
+[Greedy  0.10s] objective 218926.7 | rewarded HR visits 40/40 | HR full-K 20/20 | covered 100/100 | visited 75 | distance 1073.3
+  UAV 1: Depot -> N53 -> N19 -> N83 -> N47 -> N37 -> N50 -> N53 -> N61 -> N6 -> N47 -> N37 -> N50 -> N48 -> N20 -> N12 -> N63 -> N49 -> N46 -> N9 -> N8 -> N32 -> Depot
+  UAV 2: Depot -> N27 -> N55 -> N5 -> N40 -> N24 -> N68 -> N26 -> N55 -> N5 -> N40 -> N24 -> N68 -> N76 -> N23 -> N75 -> N22 -> N74 -> N3 -> N54 -> Depot
+  UAV 3: Depot -> N29 -> N30 -> N25 -> N35 -> N36 -> N10 -> N82 -> N4 -> N30 -> N25 -> N35 -> N36 -> N52 -> N51 -> N77 -> N78 -> N81 -> N13 -> Depot
+  UAV 4: Depot -> N59 -> N14 -> N98 -> N16 -> N44 -> N39 -> N45 -> N15 -> N101 -> N43 -> N58 -> N16 -> N44 -> N39 -> N87 -> N18 -> N62 -> N86 -> N97 -> N96 -> N95 -> N7 -> N90 -> Depot
+  UAV 5: Depot -> N21 -> N67 -> N72 -> N66 -> N33 -> N91 -> N21 -> N67 -> N72 -> N66 -> N11 -> N71 -> N70 -> N28 -> Depot
+
+--- VNS-S (max_iter=1000, max_no_improve=100, time_limit=600.0s, seed=1) ---
+  initial local search: 218926.7 -> 219014.1
+  iter    5  k=1  improved -> 219025.8  (8.5s)
+  iter   15  k=1  improved -> 219037.1  (28.1s)
+  iter   16  k=1  improved -> 219042.8  (32.4s)
+  iter   24  k=1  improved -> 219043.7  (48.4s)
+  iter   29  k=1  improved -> 219045.0  (59.7s)
+  iter   30  k=1  improved -> 219048.4  (62.3s)
+
+[VNS-S  250.9s, 130 iterations] objective 219048.4 | rewarded HR visits 40/40 | HR full-K 20/20 | covered 100/100 | visited 67 | distance 951.6
+  UAV 1: Depot -> N53 -> N9 -> N47 -> N37 -> N50 -> N20 -> N8 -> N53 -> N84 -> N46 -> N47 -> N37 -> N50 -> N48 -> N49 -> N83 -> N19 -> N90 -> Depot
+  UAV 2: Depot -> N27 -> N55 -> N5 -> N40 -> N24 -> N68 -> N56 -> N55 -> N5 -> N40 -> N24 -> N68 -> N76 -> N23 -> N74 -> N54 -> Depot
+  UAV 3: Depot -> N13 -> N81 -> N25 -> N30 -> N35 -> N36 -> N82 -> N4 -> N25 -> N30 -> N35 -> N36 -> N10 -> N52 -> N51 -> N77 -> N29 -> Depot
+  UAV 4: Depot -> N59 -> N3 -> N58 -> N16 -> N44 -> N15 -> N39 -> N45 -> N101 -> N98 -> N43 -> N16 -> N44 -> N39 -> N87 -> N18 -> N62 -> N6 -> N97 -> N95 -> Depot
+  UAV 5: Depot -> N2 -> N21 -> N72 -> N67 -> N66 -> N91 -> N31 -> N21 -> N72 -> N67 -> N66 -> N12 -> N63 -> N11 -> N32 -> N28 -> Depot

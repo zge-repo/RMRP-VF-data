@@ -1,0 +1,48 @@
+=================================================================
+DECOMPOSITION MATHEURISTIC
+=================================================================
+Instance: n25_inst4  nodes 25 (5 HR)  V_max=4  B=300
+
+--- Phase I: clustering and assignment ---
+  HR clusters (3): [[13, 7, 17], [16], [10]]
+  UAV 1: HR [13, 7, 17]  (9 copies), STD candidates 12
+  UAV 2: HR [16]  (3 copies), STD candidates 12
+  UAV 3: HR [10]  (3 copies), STD candidates 12
+  UAV 4: HR []  (0 copies), STD candidates 0
+
+--- Phase II: sequential exact subproblems ---
+Set parameter Username
+Academic license - for non-commercial use only - expires 2027-09-28
+  UAV 1: 17 visits, HR nodes [13, 7, 17], dist 453.8
+  UAV 2: 11 visits, HR nodes [16], dist 258.9
+  UAV 3: 1 visits, HR nodes [10], dist 90.0
+  Phase II objective 62197.2 (feasible=True, HR full-K 4/5, covered 24/25, 1.9s)
+
+--- Phase III: exact pairwise re-optimisation ---
+  start objective 62197.2
+  pass 1: UAV pair (3,4) re-optimised: 62197.2 -> 63122.8  [0s]
+  pass 1: UAV pair (2,4) re-optimised: 63122.8 -> 69084.6  [5s]
+  pair (1,4) skipped: HR node shared with a fixed UAV
+  pair (1,2) skipped: HR node shared with a fixed UAV
+  pair (3,4) skipped: HR node shared with a fixed UAV
+  pair (2,3) skipped: HR node shared with a fixed UAV
+  pair (1,4) skipped: HR node shared with a fixed UAV
+  pair (1,2) skipped: HR node shared with a fixed UAV
+  Phase III done: 2 pass(es), 8.6s, objective 69084.6
+
+=================================================================
+RESULTS
+=================================================================
+  UAV 1: Depot -> N13 -> N7 -> N17 -> N13 -> N7 -> N17 -> N13 -> N7 -> N17 -> N26 -> N9 -> N4 -> N22 -> N20 -> N23 -> N24 -> N2 -> Depot  | dist=453.8
+  UAV 2: Depot -> N12 -> N10 -> N16 -> N10 -> N16 -> N10 -> N5 -> Depot  | dist=330.3
+  UAV 4: Depot -> N16 -> N6 -> N25 -> N3 -> Depot  | dist=131.3
+    HR full-K      : 5/5
+    Coverage       : 25/25
+    Visited        : 18/25
+    Visit reward   : 45000.0
+    Coverage reward: 25000.0
+    Distance penalty: 915.4
+    Phase II objective : 62197.2  (1.9s)
+    Net objective  : 69084.6
+
+    Total time: 10.5s

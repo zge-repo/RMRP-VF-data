@@ -1,0 +1,75 @@
+=================================================================
+DECOMPOSITION MATHEURISTIC
+=================================================================
+Instance: n100_inst1  nodes 100 (20 HR)  V_max=7  B=300
+
+--- Phase I: clustering and assignment ---
+  HR clusters (6): [[91, 83, 99, 100, 101], [14, 16, 20, 19, 13], [32, 36, 40], [55, 54, 61], [98], [81, 71, 72]]
+  UAV 1: HR [91, 83, 99, 100, 101]  (10 copies), STD candidates 12
+  UAV 2: HR [14, 16, 20, 19, 13]  (10 copies), STD candidates 12
+  UAV 3: HR [32, 36, 40]  (6 copies), STD candidates 12
+  UAV 4: HR [55, 54, 61]  (6 copies), STD candidates 12
+  UAV 5: HR [98]  (2 copies), STD candidates 12
+  UAV 6: HR [81, 71, 72]  (6 copies), STD candidates 12
+  UAV 7: HR []  (0 copies), STD candidates 0
+
+--- Phase II: sequential exact subproblems ---
+Set parameter Username
+Academic license - for non-commercial use only - expires 2027-09-28
+  UAV 1: subproblem infeasible (9); relocating one HR node
+  UAV 1: 12 visits, HR nodes [91, 83, 99, 100], dist 196.3
+  UAV 2: 15 visits, HR nodes [14, 16, 20, 19, 13], dist 179.3
+  UAV 3: 12 visits, HR nodes [32, 36, 40], dist 189.2
+  UAV 4: 16 visits, HR nodes [55, 54, 61], dist 192.5
+  UAV 5: 9 visits, HR nodes [98], dist 176.9
+  UAV 6: 9 visits, HR nodes [81, 71, 72], dist 213.5
+  UAV 7: 1 visits, HR nodes [101], dist 76.2
+  Phase II objective 209776.2 (feasible=True, HR full-K 19/20, covered 94/100, 205.6s)
+
+--- Phase III: exact pairwise re-optimisation ---
+  start objective 209776.2
+  pass 1: UAV pair (5,7) re-optimised: 209776.2 -> 218767.3  [3s]
+  pair (1,7) skipped: HR node shared with a fixed UAV
+  pair (2,7) skipped: HR node shared with a fixed UAV
+  pair (6,7) skipped: HR node shared with a fixed UAV
+  pair (3,7) skipped: HR node shared with a fixed UAV
+  pair (4,7) skipped: HR node shared with a fixed UAV
+  pair (1,5) skipped: HR node shared with a fixed UAV
+  pair (2,5) skipped: HR node shared with a fixed UAV
+  pass 1: UAV pair (1,6) re-optimised: 218767.3 -> 218776.0  [153s]
+  pair (4,6) skipped: HR node shared with a fixed UAV
+  pair (5,6) skipped: HR node shared with a fixed UAV
+  pair (1,4) skipped: HR node shared with a fixed UAV
+  pair (1,3) skipped: HR node shared with a fixed UAV
+  pair (4,5) skipped: HR node shared with a fixed UAV
+  pair (3,5) skipped: HR node shared with a fixed UAV
+  pair (2,6) skipped: HR node shared with a fixed UAV
+  pair (3,6) skipped: HR node shared with a fixed UAV
+  pass 2: UAV pair (1,6) re-optimised: 218776.0 -> 218807.1  [233s]
+  pair (1,7) skipped: HR node shared with a fixed UAV
+  pair (6,7) skipped: HR node shared with a fixed UAV
+  pair (1,5) skipped: HR node shared with a fixed UAV
+  pair (5,6) skipped: HR node shared with a fixed UAV
+  pass 2: UAV pair (5,7) re-optimised: 218807.1 -> 218876.0  [556s]
+  pass 2: UAV pair (3,5) re-optimised: 218876.0 -> 218896.8  [591s]
+  Phase III done: 2 pass(es), 609.8s, objective 218896.8
+
+=================================================================
+RESULTS
+=================================================================
+  UAV 1: Depot -> N91 -> N87 -> N83 -> N99 -> N100 -> N91 -> N90 -> N84 -> N83 -> N99 -> N95 -> N100 -> Depot  | dist=189.8
+  UAV 2: Depot -> N19 -> N20 -> N16 -> N13 -> N14 -> N31 -> N27 -> N29 -> N19 -> N20 -> N16 -> N13 -> N14 -> N9 -> N12 -> Depot  | dist=179.3
+  UAV 3: Depot -> N101 -> N98 -> N89 -> N2 -> N3 -> N101 -> N98 -> Depot  | dist=155.5
+  UAV 4: Depot -> N55 -> N61 -> N59 -> N57 -> N54 -> N65 -> N73 -> N62 -> N56 -> N55 -> N61 -> N54 -> N58 -> N69 -> N42 -> N45 -> Depot  | dist=192.5
+  UAV 5: Depot -> N36 -> N39 -> N40 -> N32 -> N35 -> N21 -> N36 -> N40 -> N32 -> N52 -> N51 -> N49 -> N68 -> Depot  | dist=206.1
+  UAV 6: Depot -> N81 -> N71 -> N72 -> N79 -> N74 -> N78 -> N80 -> N77 -> N82 -> N81 -> N71 -> N72 -> Depot  | dist=180.1
+    HR full-K      : 20/20
+    Coverage       : 100/100
+    Visited        : 55/100
+    Visit reward   : 120000.0
+    Coverage reward: 100000.0
+    Distance penalty: 1103.2
+    Phase II objective : 209776.2  (205.6s)
+    Net objective  : 218896.8
+
+    Total time: 815.4s

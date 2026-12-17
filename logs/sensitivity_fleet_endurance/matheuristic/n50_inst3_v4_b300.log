@@ -1,0 +1,16 @@
+=================================================================
+DECOMPOSITION MATHEURISTIC
+=================================================================
+Instance: n50_inst3_v4_b300  nodes 50 (10 HR)  V_max=4  B=300
+
+--- Phase I: clustering and assignment ---
+  HR clusters (4): [[49, 27, 32, 2, 42], [10, 26, 23], [13], [50]]
+  UAV 1: HR [49, 27, 32, 2, 42]  (15 copies), STD candidates 12
+  UAV 2: HR [10, 26, 23]  (9 copies), STD candidates 12
+  UAV 3: HR [13]  (3 copies), STD candidates 12
+  UAV 4: HR [50]  (3 copies), STD candidates 12
+
+--- Phase II: sequential exact subproblems ---
+Set parameter Username
+Academic license - for non-commercial use only - expires 2027-09-28
+TIMEOUT (1800 s) - no result

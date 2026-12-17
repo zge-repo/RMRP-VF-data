@@ -1,0 +1,53 @@
+=================================================================
+DECOMPOSITION MATHEURISTIC
+=================================================================
+Instance: n25_inst1  nodes 25 (5 HR)  V_max=4  B=300
+
+--- Phase I: clustering and assignment ---
+  HR clusters (3): [[14, 26], [24], [9, 3]]
+  UAV 1: HR [14, 26]  (6 copies), STD candidates 12
+  UAV 2: HR [24]  (3 copies), STD candidates 12
+  UAV 3: HR [9, 3]  (6 copies), STD candidates 12
+  UAV 4: HR []  (0 copies), STD candidates 0
+
+--- Phase II: sequential exact subproblems ---
+Set parameter Username
+Academic license - for non-commercial use only - expires 2027-09-28
+  UAV 1: 15 visits, HR nodes [14, 26], dist 388.6
+  UAV 2: 8 visits, HR nodes [24], dist 254.9
+  UAV 3: 6 visits, HR nodes [9, 3], dist 325.7
+  Phase II objective 63030.8 (feasible=True, HR full-K 4/5, covered 25/25, 15.5s)
+
+--- Phase III: exact pairwise re-optimisation ---
+  start objective 63030.8
+  pass 1: UAV pair (1,3) re-optimised: 63030.8 -> 69096.9  [31s]
+  pair (2,3) skipped: HR node shared with a fixed UAV
+  pair (1,4) skipped: HR node shared with a fixed UAV
+  pair (1,2) skipped: HR node shared with a fixed UAV
+  pass 2: UAV pair (1,3) re-optimised: 69096.9 -> 69098.1  [72s]
+  pair (1,4) skipped: HR node shared with a fixed UAV
+  pair (3,4) skipped: HR node shared with a fixed UAV
+  pair (1,2) skipped: HR node shared with a fixed UAV
+  pair (2,3) skipped: HR node shared with a fixed UAV
+  pair (1,4) skipped: HR node shared with a fixed UAV
+  pair (3,4) skipped: HR node shared with a fixed UAV
+  pair (1,2) skipped: HR node shared with a fixed UAV
+  pair (2,3) skipped: HR node shared with a fixed UAV
+  Phase III done: 3 pass(es), 113.6s, objective 69098.1
+
+=================================================================
+RESULTS
+=================================================================
+  UAV 1: Depot -> N26 -> N14 -> N25 -> N26 -> N10 -> N14 -> N9 -> N3 -> N14 -> Depot  | dist=281.3
+  UAV 2: Depot -> N24 -> N6 -> N21 -> N8 -> N24 -> N20 -> N15 -> N24 -> Depot  | dist=254.9
+  UAV 3: Depot -> N9 -> N3 -> N18 -> N9 -> N3 -> N19 -> N26 -> N5 -> N23 -> N16 -> N11 -> N12 -> Depot  | dist=365.7
+    HR full-K      : 5/5
+    Coverage       : 25/25
+    Visited        : 19/25
+    Visit reward   : 45000.0
+    Coverage reward: 25000.0
+    Distance penalty: 901.9
+    Phase II objective : 63030.8  (15.5s)
+    Net objective  : 69098.1
+
+    Total time: 129.1s

@@ -1,0 +1,27 @@
+Instance,Best_Objective_LB,Best_Bound_UB,Gap_pct,Status
+n25_inst1,69140.69,69378.29,0.3436,TimeLimit
+n25_inst2,69320.36,69501.73,0.2616,TimeLimit
+n25_inst3,69355.12,69558.54,0.2933,TimeLimit
+n25_inst4,69204.53,69357.76,0.2214,TimeLimit
+n25_inst5,69166.61,69479.51,0.4524,TimeLimit
+n25_inst6,69172.88,69330.24,0.2275,TimeLimit
+n25_inst7,69348.33,69514.68,0.2399,TimeLimit
+n25_inst8,69442.38,69520.46,0.1124,TimeLimit
+n25_inst9,69293.58,69529.04,0.3398,TimeLimit
+n25_inst10,69121.54,69383.64,0.3792,TimeLimit
+n50_inst1,138844.88,139678.99,0.6007,TimeLimit
+n50_inst2,138654.81,139591.25,0.6754,TimeLimit
+n50_inst3,138595.25,139582.32,0.7122,TimeLimit
+n50_inst4,138823.04,139670.30,0.6103,TimeLimit
+n50_inst5,138633.02,139503.33,0.6278,TimeLimit
+n50_inst6,138768.68,139333.02,0.4067,TimeLimit
+n50_inst7,138756.17,139266.84,0.3680,TimeLimit
+n50_inst8,138726.07,139367.09,0.4621,TimeLimit
+n50_inst9,138673.73,139344.65,0.4838,TimeLimit
+n50_inst10,138783.12,139344.79,0.4047,TimeLimit
+n100_inst1,,219714.28,,OutOfMemory (bound at interruption)
+n100_inst2,,219349.79,,OutOfMemory (bound at interruption)
+n100_inst3,,219314.61,,OutOfMemory (bound at interruption)
+n100_inst4,,219338.78,,OutOfMemory (bound at interruption)
+n100_inst5,,219285.42,,OutOfMemory (bound at interruption)
+n100_inst6,,219344.95,,OutOfMemory (bound at interruption)

@@ -1,0 +1,5 @@
+Instance,Timestamp,Objective,PhaseII_Objective,Active_Drones,V_max,B,Nodes_Visited,Nodes_Covered,Total_Nodes,HR_full_K,Visit_Reward,Coverage_Reward,Distance_Penalty,PhaseII_Time_s,Solve_Time_s,Phase3
+case_v8_v2_b300,20261208_153930,143603.37,143603.37,2,2,300,24,45,55,11/11,99000.0,45000.0,396.6,23.7,84.0,Yes
+case_v8_v3_b300,20261208_154722,153559.55,143603.37,3,3,300,31,55,55,11/11,99000.0,55000.0,440.5,23.9,472.3,Yes
+case_v8_v6_b200,20261208_155653,153520.78,143604.82,2,6,200,28,55,55,11/11,99000.0,55000.0,479.2,17.1,570.5,Yes
+case_v8_v6_b250,20261208_160126,153473.78,140610.64,5,6,250,35,55,55,11/11,99000.0,55000.0,526.2,16.6,273.5,Yes

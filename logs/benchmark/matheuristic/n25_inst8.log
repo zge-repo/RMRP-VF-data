@@ -1,0 +1,38 @@
+=================================================================
+DECOMPOSITION MATHEURISTIC
+=================================================================
+Instance: n25_inst8  nodes 25 (5 HR)  V_max=4  B=300
+
+--- Phase I: clustering and assignment ---
+  HR clusters (2): [[4, 5], [2, 20, 14]]
+  UAV 1: HR [4, 5]  (6 copies), STD candidates 12
+  UAV 2: HR [2, 20, 14]  (9 copies), STD candidates 12
+  UAV 3: HR []  (0 copies), STD candidates 0
+  UAV 4: HR []  (0 copies), STD candidates 0
+
+--- Phase II: sequential exact subproblems ---
+Set parameter Username
+Academic license - for non-commercial use only - expires 2027-09-28
+  UAV 1: 16 visits, HR nodes [4, 5], dist 366.6
+  UAV 2: 16 visits, HR nodes [2, 20, 14], dist 328.4
+  Phase II objective 69304.9 (feasible=True, HR full-K 5/5, covered 25/25, 2.4s)
+
+--- Phase III: exact pairwise re-optimisation ---
+  start objective 69304.9
+  Phase III done: 1 pass(es), 67.1s, objective 69304.9
+
+=================================================================
+RESULTS
+=================================================================
+  UAV 1: Depot -> N23 -> N5 -> N4 -> N18 -> N26 -> N5 -> N4 -> N16 -> N6 -> N5 -> N4 -> N10 -> N25 -> N17 -> N7 -> N13 -> Depot  | dist=366.6
+  UAV 2: Depot -> N9 -> N2 -> N20 -> N14 -> N12 -> N2 -> N20 -> N14 -> N24 -> N15 -> N2 -> N14 -> N20 -> N21 -> N19 -> N8 -> Depot  | dist=328.4
+    HR full-K      : 5/5
+    Coverage       : 25/25
+    Visited        : 22/25
+    Visit reward   : 45000.0
+    Coverage reward: 25000.0
+    Distance penalty: 695.1
+    Phase II objective : 69304.9  (2.4s)
+    Net objective  : 69304.9
+
+    Total time: 69.5s

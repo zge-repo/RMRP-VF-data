@@ -1,0 +1,17 @@
+Instance koyceğız_ula_forest_v8: 55 task nodes (11 HR), V_max=6, B=300
+
+[Greedy  0.02s] objective 153563.7 | rewarded HR visits 33/33 | HR full-K 11/11 | covered 55/55 | visited 38 | distance 436.3
+  UAV 1: Depot -> N28 -> N5 -> N32 -> N38 -> N8 -> N7 -> N9 -> N10 -> N46 -> N53 -> N28 -> N5 -> N38 -> N8 -> N7 -> N42 -> N9 -> N10 -> N46 -> N41 -> N28 -> N5 -> N38 -> N8 -> N7 -> N9 -> N10 -> N48 -> N50 -> N46 -> N33 -> Depot
+  UAV 2: Depot -> N4 -> N3 -> N1 -> N2 -> N12 -> N11 -> N19 -> N21 -> N23 -> N17 -> N15 -> N4 -> N3 -> N1 -> N14 -> N13 -> N16 -> N18 -> N22 -> N26 -> N20 -> N24 -> N4 -> N3 -> N1 -> N6 -> N30 -> N31 -> N49 -> Depot
+
+--- VNS-S (max_iter=1000, max_no_improve=100, time_limit=600.0s, seed=2) ---
+  initial local search: 153563.7 -> 153629.0
+  iter    2  k=1  improved -> 153637.8  (0.7s)
+  iter    2  k=1  improved -> 153639.7  (1.5s)
+  iter   64  k=1  improved -> 153647.4  (26.5s)
+  iter   67  k=1  improved -> 153647.5  (27.9s)
+  iter   72  k=1  improved -> 153652.5  (29.4s)
+
+[VNS-S  51.4s, 172 iterations] objective 153652.5 | rewarded HR visits 33/33 | HR full-K 11/11 | covered 55/55 | visited 26 | distance 347.5
+  UAV 1: Depot -> N28 -> N1 -> N3 -> N4 -> N32 -> N31 -> N36 -> N16 -> N1 -> N3 -> N4 -> N24 -> N19 -> N12 -> N2 -> N14 -> N15 -> N1 -> N3 -> N4 -> Depot
+  UAV 2: Depot -> N5 -> N38 -> N8 -> N7 -> N40 -> N10 -> N9 -> N46 -> N33 -> N28 -> N5 -> N38 -> N8 -> N7 -> N10 -> N9 -> N53 -> N46 -> N28 -> N5 -> N38 -> N8 -> N7 -> N10 -> N49 -> N48 -> N9 -> N46 -> Depot

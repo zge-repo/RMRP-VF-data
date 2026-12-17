@@ -1,0 +1,27 @@
+Instance,Best_Objective_LB,Best_Bound_UB,Gap_pct,Solve_Time_s,Status
+n25_inst1,68934.82,69603.12,0.9695,22.38,Optimal(MIPGap 4%)
+n25_inst2,68813.66,69696.81,1.2834,23.03,Optimal(MIPGap 4%)
+n25_inst3,69042.72,69649.33,0.8786,10.79,Optimal(MIPGap 4%)
+n25_inst4,68835.02,69499.31,0.9650,16.31,Optimal(MIPGap 4%)
+n25_inst5,68923.97,69679.49,1.0962,16.44,Optimal(MIPGap 4%)
+n25_inst6,68841.22,69559.06,1.0427,41.40,Optimal(MIPGap 4%)
+n25_inst7,68979.10,69577.41,0.8674,14.25,Optimal(MIPGap 4%)
+n25_inst8,69035.43,69573.83,0.7799,35.01,Optimal(MIPGap 4%)
+n25_inst9,69182.69,69590.51,0.5895,8.29,Optimal(MIPGap 4%)
+n25_inst10,68724.58,69454.09,1.0615,14.10,Optimal(MIPGap 4%)
+n50_inst1,135584.26,139731.74,3.0590,154.70,Optimal(MIPGap 4%)
+n50_inst2,135300.80,139629.63,3.1994,270.13,Optimal(MIPGap 4%)
+n50_inst3,135362.65,139743.34,3.2363,176.18,Optimal(MIPGap 4%)
+n50_inst4,138382.63,139727.72,0.9720,139.87,Optimal(MIPGap 4%)
+n50_inst5,138459.47,139671.43,0.8753,475.98,Optimal(MIPGap 4%)
+n50_inst6,135214.49,139402.39,3.0972,127.30,Optimal(MIPGap 4%)
+n50_inst7,138379.61,139334.16,0.6898,236.60,Optimal(MIPGap 4%)
+n50_inst8,135739.39,139450.73,2.7342,247.91,Optimal(MIPGap 4%)
+n50_inst9,135526.92,139408.75,2.8642,273.40,Optimal(MIPGap 4%)
+n50_inst10,135377.95,139441.33,3.0015,144.03,Optimal(MIPGap 4%)
+n100_inst1,,,,108.6,"OutOfMemory (presolve, no bound)"
+n100_inst2,,,,106.1,"OutOfMemory (presolve, no bound)"
+n100_inst3,,,,100.8,"OutOfMemory (presolve, no bound)"
+n100_inst4,,,,99.3,"OutOfMemory (presolve, no bound)"
+n100_inst5,,,,108.2,"OutOfMemory (presolve, no bound)"
+n100_inst6,,,,101.9,"OutOfMemory (presolve, no bound)"

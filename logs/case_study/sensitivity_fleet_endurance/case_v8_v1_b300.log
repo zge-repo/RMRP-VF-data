@@ -1,0 +1,13 @@
+=================================================================
+DECOMPOSITION MATHEURISTIC
+=================================================================
+Instance: case_v8_v1_b300  nodes 55 (11 HR)  V_max=1  B=300
+
+--- Phase I: clustering and assignment ---
+  HR clusters (1): [[28, 5, 38, 8, 7, 9, 10, 46, 4, 3, 1]]
+  UAV 1: HR [28, 5, 38, 8, 7, 9, 10, 46, 4, 3, 1]  (33 copies), STD candidates 12
+
+--- Phase II: sequential exact subproblems ---
+Set parameter Username
+Academic license - for non-commercial use only - expires 2027-09-28
+  UAV 1: subproblem infeasible (9); relocating one HR node

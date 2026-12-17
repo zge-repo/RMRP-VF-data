@@ -1,0 +1,45 @@
+=================================================================
+DECOMPOSITION MATHEURISTIC
+=================================================================
+Instance: case_v8_v6_b200  nodes 55 (11 HR)  V_max=6  B=200
+
+--- Phase I: clustering and assignment ---
+  HR clusters (2): [[28, 5, 38, 8, 7, 9, 10, 46], [4, 3, 1]]
+  UAV 1: HR [28, 5, 38, 8, 7, 9, 10, 46]  (24 copies), STD candidates 12
+  UAV 2: HR [4, 3, 1]  (9 copies), STD candidates 12
+  UAV 3: HR []  (0 copies), STD candidates 0
+  UAV 4: HR []  (0 copies), STD candidates 0
+  UAV 5: HR []  (0 copies), STD candidates 0
+  UAV 6: HR []  (0 copies), STD candidates 0
+
+--- Phase II: sequential exact subproblems ---
+Set parameter Username
+Academic license - for non-commercial use only - expires 2027-09-28
+  UAV 1: 29 visits, HR nodes [28, 5, 38, 8, 7, 9, 10, 46], dist 198.2
+  UAV 2: 22 visits, HR nodes [4, 3, 1], dist 197.0
+  Phase II objective 143604.8 (feasible=True, HR full-K 11/11, covered 45/55, 17.1s)
+
+--- Phase III: exact pairwise re-optimisation ---
+  start objective 143604.8
+  pass 1: UAV pair (3,4) re-optimised: 143604.8 -> 152483.0  [0s]
+  pass 1: UAV pair (3,5) re-optimised: 152483.0 -> 153420.4  [0s]
+  pass 1: UAV pair (2,4) re-optimised: 153420.4 -> 153480.3  [114s]
+  pass 2: UAV pair (4,5) re-optimised: 153480.3 -> 153501.2  [247s]
+  pass 2: UAV pair (3,4) re-optimised: 153501.2 -> 153520.8  [336s]
+  Phase III done: 3 pass(es), 553.4s, objective 153520.8
+
+=================================================================
+RESULTS
+=================================================================
+  UAV 1: Depot -> N38 -> N8 -> N7 -> N10 -> N9 -> N46 -> N28 -> N5 -> N30 -> N38 -> N8 -> N7 -> N40 -> N9 -> N10 -> N43 -> N46 -> N5 -> N28 -> N38 -> N8 -> N7 -> N49 -> N10 -> N9 -> N46 -> N5 -> N22 -> N28 -> Depot  | dist=198.2
+  UAV 4: Depot -> N33 -> N4 -> N3 -> N25 -> N11 -> N2 -> N1 -> N16 -> N31 -> N32 -> N4 -> N3 -> N21 -> N1 -> N44 -> N3 -> N4 -> N26 -> N1 -> N55 -> N50 -> Depot  | dist=281.1
+    HR full-K      : 11/11
+    Coverage       : 55/55
+    Visited        : 28/55
+    Visit reward   : 99000.0
+    Coverage reward: 55000.0
+    Distance penalty: 479.2
+    Phase II objective : 143604.8  (17.1s)
+    Net objective  : 153520.8
+
+    Total time: 570.5s

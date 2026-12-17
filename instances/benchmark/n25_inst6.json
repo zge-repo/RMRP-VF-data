@@ -1,0 +1,462 @@
+{
+  "meta": {
+    "name": "n25_inst6",
+    "n_task_nodes": 25,
+    "n_high_risk": 5,
+    "n_standard": 20,
+    "depot_id": 1,
+    "V_max": 4
+  },
+  "params": {
+    "B": 300,
+    "V_max": 4,
+    "v": 2.0,
+    "s": 2.0,
+    "epsilon": 15.0,
+    "R": 5.0,
+    "M": 300,
+    "omega1": 3000.0,
+    "omega2": 1000.0,
+    "omega3": 1.0,
+    "delta_HR": 45,
+    "delta_STD": 70,
+    "K_comp_max_HR": 3,
+    "K_comp_max_STD": 2
+  },
+  "risk_classification": {
+    "method": "Spatial Isolation Score (SIS)",
+    "k_neighbours": 3,
+    "high_risk_pct": 0.2,
+    "threshold_type": "top 20% by SIS",
+    "SIS_scores": {
+      "2": 9.0834,
+      "3": 14.3313,
+      "4": 7.5925,
+      "5": 11.8451,
+      "6": 12.7128,
+      "7": 3.5738,
+      "8": 20.5073,
+      "9": 12.1833,
+      "10": 9.9626,
+      "11": 9.297,
+      "12": 16.1183,
+      "13": 23.3985,
+      "14": 9.361,
+      "15": 5.1139,
+      "16": 6.1718,
+      "17": 10.5326,
+      "18": 8.2649,
+      "19": 9.9223,
+      "20": 9.0039,
+      "21": 32.2464,
+      "22": 13.6367,
+      "23": 5.2093,
+      "24": 7.3685,
+      "25": 4.2401,
+      "26": 17.7771
+    },
+    "high_risk_ids": [
+      8,
+      12,
+      13,
+      21,
+      26
+    ]
+  },
+  "nodes": [
+    {
+      "id": 1,
+      "x": 35.0,
+      "y": 35.0,
+      "z": 0.0,
+      "type": "depot",
+      "delta": 0,
+      "risk_factor": 0.0,
+      "K": 0,
+      "Ni": [
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "x": 55.0,
+      "y": 54.0,
+      "z": 0.0,
+      "type": "standard",
+      "delta": 70,
+      "risk_factor": 2.0,
+      "K": 2,
+      "K_theoretical": 4,
+      "Ni": [
+        2
+      ],
+      "SIS": 9.0834
+    },
+    {
+      "id": 3,
+      "x": 8.0,
+      "y": 56.0,
+      "z": 0.0,
+      "type": "standard",
+      "delta": 70,
+      "risk_factor": 2.0,
+      "K": 2,
+      "K_theoretical": 4,
+      "Ni": [
+        3
+      ],
+      "SIS": 14.3313
+    },
+    {
+      "id": 4,
+      "x": 57.0,
+      "y": 48.0,
+      "z": 0.0,
+      "type": "standard",
+      "delta": 70,
+      "risk_factor": 2.0,
+      "K": 2,
+      "K_theoretical": 4,
+      "Ni": [
+        4
+      ],
+      "SIS": 7.5925
+    },
+    {
+      "id": 5,
+      "x": 5.0,
+      "y": 30.0,
+      "z": 0.0,
+      "type": "standard",
+      "delta": 70,
+      "risk_factor": 2.0,
+      "K": 2,
+      "K_theoretical": 4,
+      "Ni": [
+        5
+      ],
+      "SIS": 11.8451
+    },
+    {
+      "id": 6,
+      "x": 26.0,
+      "y": 52.0,
+      "z": 0.0,
+      "type": "standard",
+      "delta": 70,
+      "risk_factor": 2.0,
+      "K": 2,
+      "K_theoretical": 4,
+      "Ni": [
+        6
+      ],
+      "SIS": 12.7128
+    },
+    {
+      "id": 7,
+      "x": 22.0,
+      "y": 27.0,
+      "z": 0.0,
+      "type": "standard",
+      "delta": 70,
+      "risk_factor": 2.0,
+      "K": 2,
+      "K_theoretical": 4,
+      "Ni": [
+        7,
+        15,
+        23,
+        25
+      ],
+      "SIS": 3.5738
+    },
+    {
+      "id": 8,
+      "x": 27.0,
+      "y": 69.0,
+      "z": 0.0,
+      "type": "high_risk",
+      "delta": 45,
+      "risk_factor": 3.0,
+      "K": 3,
+      "K_theoretical": 6,
+      "Ni": [
+        8
+      ],
+      "SIS": 20.5073
+    },
+    {
+      "id": 9,
+      "x": 46.0,
+      "y": 59.0,
+      "z": 0.0,
+      "type": "standard",
+      "delta": 70,
+      "risk_factor": 2.0,
+      "K": 2,
+      "K_theoretical": 4,
+      "Ni": [
+        9
+      ],
+      "SIS": 12.1833
+    },
+    {
+      "id": 10,
+      "x": 15.0,
+      "y": 47.0,
+      "z": 0.0,
+      "type": "standard",
+      "delta": 70,
+      "risk_factor": 2.0,
+      "K": 2,
+      "K_theoretical": 4,
+      "Ni": [
+        10
+      ],
+      "SIS": 9.9626
+    },
+    {
+      "id": 11,
+      "x": 47.0,
+      "y": 47.0,
+      "z": 0.0,
+      "type": "standard",
+      "delta": 70,
+      "risk_factor": 2.0,
+      "K": 2,
+      "K_theoretical": 4,
+      "Ni": [
+        11
+      ],
+      "SIS": 9.297
+    },
+    {
+      "id": 12,
+      "x": 57.0,
+      "y": 68.0,
+      "z": 0.0,
+      "type": "high_risk",
+      "delta": 45,
+      "risk_factor": 3.0,
+      "K": 3,
+      "K_theoretical": 6,
+      "Ni": [
+        12
+      ],
+      "SIS": 16.1183
+    },
+    {
+      "id": 13,
+      "x": 65.0,
+      "y": 20.0,
+      "z": 0.0,
+      "type": "high_risk",
+      "delta": 45,
+      "risk_factor": 3.0,
+      "K": 3,
+      "K_theoretical": 6,
+      "Ni": [
+        13
+      ],
+      "SIS": 23.3985
+    },
+    {
+      "id": 14,
+      "x": 11.0,
+      "y": 31.0,
+      "z": 0.0,
+      "type": "standard",
+      "delta": 70,
+      "risk_factor": 2.0,
+      "K": 2,
+      "K_theoretical": 4,
+      "Ni": [
+        14
+      ],
+      "SIS": 9.361
+    },
+    {
+      "id": 15,
+      "x": 25.0,
+      "y": 30.0,
+      "z": 0.0,
+      "type": "standard",
+      "delta": 70,
+      "risk_factor": 2.0,
+      "K": 2,
+      "K_theoretical": 4,
+      "Ni": [
+        7,
+        15
+      ],
+      "SIS": 5.1139
+    },
+    {
+      "id": 16,
+      "x": 19.0,
+      "y": 21.0,
+      "z": 0.0,
+      "type": "standard",
+      "delta": 70,
+      "risk_factor": 2.0,
+      "K": 2,
+      "K_theoretical": 4,
+      "Ni": [
+        16
+      ],
+      "SIS": 6.1718
+    },
+    {
+      "id": 17,
+      "x": 10.0,
+      "y": 43.0,
+      "z": 0.0,
+      "type": "standard",
+      "delta": 70,
+      "risk_factor": 2.0,
+      "K": 2,
+      "K_theoretical": 4,
+      "Ni": [
+        17
+      ],
+      "SIS": 10.5326
+    },
+    {
+      "id": 18,
+      "x": 53.0,
+      "y": 43.0,
+      "z": 0.0,
+      "type": "standard",
+      "delta": 70,
+      "risk_factor": 2.0,
+      "K": 2,
+      "K_theoretical": 4,
+      "Ni": [
+        18
+      ],
+      "SIS": 8.2649
+    },
+    {
+      "id": 19,
+      "x": 27.0,
+      "y": 43.0,
+      "z": 0.0,
+      "type": "standard",
+      "delta": 70,
+      "risk_factor": 2.0,
+      "K": 2,
+      "K_theoretical": 4,
+      "Ni": [
+        19
+      ],
+      "SIS": 9.9223
+    },
+    {
+      "id": 20,
+      "x": 28.0,
+      "y": 18.0,
+      "z": 0.0,
+      "type": "standard",
+      "delta": 70,
+      "risk_factor": 2.0,
+      "K": 2,
+      "K_theoretical": 4,
+      "Ni": [
+        20
+      ],
+      "SIS": 9.0039
+    },
+    {
+      "id": 21,
+      "x": 67.0,
+      "y": 5.0,
+      "z": 0.0,
+      "type": "high_risk",
+      "delta": 45,
+      "risk_factor": 3.0,
+      "K": 3,
+      "K_theoretical": 6,
+      "Ni": [
+        21
+      ],
+      "SIS": 32.2464
+    },
+    {
+      "id": 22,
+      "x": 6.0,
+      "y": 12.0,
+      "z": 0.0,
+      "type": "standard",
+      "delta": 70,
+      "risk_factor": 2.0,
+      "K": 2,
+      "K_theoretical": 4,
+      "Ni": [
+        22
+      ],
+      "SIS": 13.6367
+    },
+    {
+      "id": 23,
+      "x": 25.0,
+      "y": 24.0,
+      "z": 0.0,
+      "type": "standard",
+      "delta": 70,
+      "risk_factor": 2.0,
+      "K": 2,
+      "K_theoretical": 4,
+      "Ni": [
+        7,
+        23
+      ],
+      "SIS": 5.2093
+    },
+    {
+      "id": 24,
+      "x": 26.0,
+      "y": 35.0,
+      "z": 0.0,
+      "type": "standard",
+      "delta": 70,
+      "risk_factor": 2.0,
+      "K": 2,
+      "K_theoretical": 4,
+      "Ni": [
+        24
+      ],
+      "SIS": 7.3685
+    },
+    {
+      "id": 25,
+      "x": 20.0,
+      "y": 26.0,
+      "z": 0.0,
+      "type": "standard",
+      "delta": 70,
+      "risk_factor": 2.0,
+      "K": 2,
+      "K_theoretical": 4,
+      "Ni": [
+        7,
+        25
+      ],
+      "SIS": 4.2401
+    },
+    {
+      "id": 26,
+      "x": 5.0,
+      "y": 5.0,
+      "z": 0.0,
+      "type": "high_risk",
+      "delta": 45,
+      "risk_factor": 3.0,
+      "K": 3,
+      "K_theoretical": 6,
+      "Ni": [
+        26
+      ],
+      "SIS": 17.7771
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+
+=================================================================
+Instance : n100_inst5
+Nodes    : 100 task  (20 HR + 80 STD)
+Depot    : Node 1
+=================================================================
+B=300  V_max=7  v=2.0  s=2.0  ε=15.0  R=5.0
+High-Risk IDs: [5, 24, 25, 30, 35, 36, 37, 39, 40, 44, 47, 50, 53, 55, 65, 66, 67, 68, 72, 87]
+
+Sanal node sayısı : 201  (depot dahil)
+Ziyaret değişkeni : 200
+Arc sayısı        : 40000
+Set parameter Username
+Academic license - for non-commercial use only - expires 2027-09-28
+Set parameter TimeLimit to value 3600
+Set parameter OutputFlag to value 1
+Set parameter MIPFocus to value 1
+Set parameter Heuristics to value 0.8
+Set parameter NoRelHeurTime to value 600
+Set parameter MIPGap to value 0.04
+Set parameter Presolve to value 2
+Set parameter MemLimit to value 28
+
+Model çözülüyor... (TimeLimit=3600.0s, MemLimit=28.0 GB)
+
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Ubuntu 26.04.1 LTS")
+
+CPU model: 13th Gen Intel(R) Core(TM) i5-13600K, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 20 threads
+
+Non-default parameters:
+TimeLimit  3600
+MemLimit  28
+MIPGap  0.04
+Heuristics  0.8
+MIPFocus  1
+NoRelHeurTime  600
+Presolve  2
+
+Optimize a model with 562061 rows, 281910 columns and 2240235 nonzeros (Max)
+Model fingerprint: 0xbed317db
+Model has 280140 linear objective coefficients
+Variable types: 201 continuous, 281709 integer (281709 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 3e+02]
+  Objective range  [1e+00, 3e+03]
+  Bounds range     [1e+00, 3e+02]
+  RHS range        [1e+00, 6e+02]
+
+Presolve removed 1506 rows and 171 columns (presolve time = 5s)...
+Presolve removed 1506 rows and 171 columns (presolve time = 10s)...
+Presolve removed 1506 rows and 171 columns (presolve time = 15s)...
+Presolve removed 1506 rows and 171 columns (presolve time = 20s)...
+Presolve removed 1506 rows and 171 columns (presolve time = 25s)...
+Presolve removed 1506 rows and 171 columns (presolve time = 30s)...
+Presolve removed 1506 rows and 171 columns (presolve time = 35s)...
+Presolve removed 1506 rows and 171 columns (presolve time = 40s)...
+Presolve removed 1506 rows and 171 columns (presolve time = 45s)...
+Presolve removed 1506 rows and 171 columns (presolve time = 50s)...
+Presolve removed 1506 rows and 171 columns (presolve time = 55s)...
+Presolve removed 1506 rows and 171 columns (presolve time = 60s)...
+Presolve removed 1506 rows and 171 columns (presolve time = 65s)...
+Presolve removed 1506 rows and 171 columns (presolve time = 73s)...
+Presolve removed 1506 rows and 171 columns (presolve time = 78s)...
+Presolve removed 1506 rows and 171 columns (presolve time = 89s)...
+Presolve removed 1506 rows and 171 columns (presolve time = 97s)...
+Presolve removed 1506 rows and 25540 columns
+Presolve time: 107.85s
+
+Explored 0 nodes (0 simplex iterations) in 108.16 seconds (167.63 work units)
+Thread count was 1 (of 20 available processors)
+
+Solution count 0
+
+Best objective -, best bound -, gap -
+
+=================================================================
+GUROBI ERROR 10001: Out of memory
+Instance: n100_inst5  |  Runtime: 108.2 s  |  NodeCount: 0  |  SolCount: 0
+=================================================================
+Çözüm bulunamadı (Out of memory).

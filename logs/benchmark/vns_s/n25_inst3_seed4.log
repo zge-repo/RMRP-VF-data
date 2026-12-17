@@ -1,0 +1,18 @@
+Instance n25_inst3: 25 task nodes (5 HR), V_max=4, B=300
+
+[Greedy  0.00s] objective 69253.3 | rewarded HR visits 15/15 | HR full-K 5/5 | covered 25/25 | visited 24 | distance 746.7
+  UAV 1: Depot -> N9 -> N25 -> N5 -> N9 -> N25 -> N5 -> N9 -> N25 -> N5 -> Depot
+  UAV 2: Depot -> N8 -> N10 -> N2 -> N12 -> N6 -> N3 -> N8 -> N26 -> N15 -> N20 -> N18 -> N21 -> N8 -> Depot
+  UAV 3: Depot -> N24 -> N7 -> N17 -> N16 -> N22 -> N19 -> N24 -> N14 -> N4 -> N23 -> N11 -> N24 -> Depot
+
+--- VNS-S (max_iter=1000, max_no_improve=100, time_limit=600.0s, seed=4) ---
+  initial local search: 69253.3 -> 69355.9
+  iter    3  k=1  improved -> 69359.3  (0.1s)
+  iter    8  k=1  improved -> 69363.4  (0.4s)
+  iter   18  k=1  improved -> 69392.9  (0.9s)
+  iter   28  k=1  improved -> 69393.7  (1.3s)
+
+[VNS-S  5.0s, 128 iterations] objective 69393.7 | rewarded HR visits 15/15 | HR full-K 5/5 | covered 25/25 | visited 17 | distance 606.3
+  UAV 2: Depot -> N3 -> N9 -> N24 -> N16 -> N23 -> N11 -> N8 -> N18 -> N21 -> N20 -> N15 -> N26 -> N8 -> Depot
+  UAV 3: Depot -> N12 -> N10 -> N8 -> Depot
+  UAV 4: Depot -> N7 -> N5 -> N25 -> N9 -> N24 -> N5 -> N25 -> N9 -> N24 -> N5 -> N25 -> Depot

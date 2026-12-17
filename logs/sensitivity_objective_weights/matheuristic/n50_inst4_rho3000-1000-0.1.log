@@ -1,0 +1,48 @@
+=================================================================
+DECOMPOSITION MATHEURISTIC
+=================================================================
+Instance: n50_inst4_rho3000-1000-0.1  nodes 50 (10 HR)  V_max=6  B=300
+
+--- Phase I: clustering and assignment ---
+  HR clusters (4): [[42, 31, 35], [39, 38, 46], [29], [41, 11, 45]]
+  UAV 1: HR [42, 31, 35]  (9 copies), STD candidates 12
+  UAV 2: HR [39, 38, 46]  (9 copies), STD candidates 12
+  UAV 3: HR [29]  (3 copies), STD candidates 12
+  UAV 4: HR [41, 11, 45]  (9 copies), STD candidates 12
+  UAV 5: HR []  (0 copies), STD candidates 0
+  UAV 6: HR []  (0 copies), STD candidates 0
+
+--- Phase II: sequential exact subproblems ---
+Set parameter Username
+Academic license - for non-commercial use only - expires 2027-09-28
+  UAV 1: 15 visits, HR nodes [42, 31, 35], dist 265.7
+  UAV 2: 18 visits, HR nodes [39, 38, 46], dist 242.7
+  UAV 3: 11 visits, HR nodes [29], dist 241.6
+  UAV 4: 12 visits, HR nodes [41, 11, 45], dist 315.8
+  Phase II objective 133893.4 (feasible=True, HR full-K 10/10, covered 44/50, 2.6s)
+
+--- Phase III: exact pairwise re-optimisation ---
+  start objective 133893.4
+  pass 1: UAV pair (5,6) re-optimised: 133893.4 -> 139884.3  [0s]
+  pass 1: UAV pair (3,5) re-optimised: 139884.3 -> 139885.5  [17s]
+  pass 1: UAV pair (3,6) re-optimised: 139885.5 -> 139891.3  [18s]
+  pass 1: UAV pair (4,5) re-optimised: 139891.3 -> 139893.7  [18s]
+  Phase III done: 2 pass(es), 490.7s, objective 139893.7
+
+=================================================================
+RESULTS
+=================================================================
+  UAV 1: Depot -> N42 -> N43 -> N32 -> N35 -> N31 -> N18 -> N42 -> N26 -> N35 -> N31 -> N51 -> N42 -> N35 -> N31 -> N24 -> Depot  | dist=265.7
+  UAV 2: Depot -> N38 -> N46 -> N39 -> N4 -> N15 -> N7 -> N14 -> N38 -> N46 -> N39 -> N44 -> N19 -> N23 -> N38 -> N46 -> N39 -> N40 -> N6 -> Depot  | dist=242.7
+  UAV 3: Depot -> N30 -> N34 -> N29 -> N27 -> N3 -> N28 -> N9 -> N29 -> N17 -> N47 -> N10 -> N29 -> N2 -> N37 -> Depot  | dist=262.5
+  UAV 5: Depot -> N41 -> N45 -> N11 -> N48 -> N13 -> N41 -> N45 -> N11 -> N8 -> N41 -> N45 -> N11 -> Depot  | dist=291.7
+    HR full-K      : 10/10
+    Coverage       : 50/50
+    Visited        : 39/50
+    Visit reward   : 90000.0
+    Coverage reward: 50000.0
+    Distance penalty: 1062.6
+    Phase II objective : 133893.4  (2.6s)
+    Net objective  : 139893.7
+
+    Total time: 493.3s

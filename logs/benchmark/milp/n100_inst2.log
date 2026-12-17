@@ -1,0 +1,211 @@
+
+=================================================================
+Instance : n100_inst2
+Nodes    : 100 task  (20 HR + 80 STD)
+Depot    : Node 1
+=================================================================
+B=300  V_max=7  v=2.0  s=2.0  ε=15.0  R=5.0
+High-Risk IDs: [5, 16, 21, 24, 25, 30, 35, 36, 37, 39, 44, 47, 50, 53, 55, 66, 67, 68, 72, 87]
+
+Sanal node sayısı : 201  (depot dahil)
+Ziyaret değişkeni : 200
+Arc sayısı        : 40000
+Set parameter Username
+Academic license - for non-commercial use only - expires 2027-09-28
+Set parameter TimeLimit to value 3600
+Set parameter OutputFlag to value 1
+Set parameter NoRelHeurTime to value 0
+Set parameter MemLimit to value 28
+
+Model çözülüyor... (TimeLimit=3600.0s, MemLimit=28.0 GB)
+
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Ubuntu 26.04.1 LTS")
+
+CPU model: 13th Gen Intel(R) Core(TM) i5-13600K, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 20 threads
+
+Non-default parameters:
+TimeLimit  3600
+MemLimit  28
+
+Optimize a model with 562061 rows, 281910 columns and 2240243 nonzeros (Max)
+Model fingerprint: 0x9d990db2
+Model has 280140 linear objective coefficients
+Variable types: 201 continuous, 281709 integer (281709 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 3e+02]
+  Objective range  [1e+00, 3e+03]
+  Bounds range     [1e+00, 3e+02]
+  RHS range        [1e+00, 6e+02]
+
+Presolve removed 1478 rows and 157 columns (presolve time = 5s)...
+Presolve removed 1478 rows and 157 columns (presolve time = 10s)...
+Presolve removed 1478 rows and 157 columns (presolve time = 15s)...
+Presolve removed 1478 rows and 157 columns (presolve time = 20s)...
+Presolve removed 1478 rows and 157 columns (presolve time = 29s)...
+Presolve removed 1478 rows and 157 columns (presolve time = 35s)...
+Presolve removed 1478 rows and 157 columns (presolve time = 38s)...
+Presolve removed 1478 rows and 22492 columns (presolve time = 44s)...
+Presolve removed 43998 rows and 22492 columns (presolve time = 45s)...
+Presolve removed 43998 rows and 22492 columns
+Presolve time: 45.86s
+Presolved: 518063 rows, 259418 columns, 2060973 nonzeros
+Variable types: 200 continuous, 259218 integer (259218 binary)
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Root barrier log...
+
+Ordering time: 0.53s
+
+Barrier statistics:
+ Dense cols : 200
+ AA' NZ     : 2.573e+06
+ Factor NZ  : 6.776e+06 (roughly 400 MB of memory)
+ Factor Ops : 7.088e+09 (less than 1 second per iteration)
+ Threads    : 17
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0  -1.57503753e+08  1.57129725e+10  1.37e+05 1.78e+02  1.34e+06    50s
+   1  -1.46296444e+08  1.80338503e+10  1.15e+05 6.61e+02  1.14e+06    50s
+   2  -7.58309508e+07  3.22925934e+10  6.06e+04 2.18e-11  6.18e+05    50s
+   3  -3.51725640e+06  2.97163755e+10  3.12e+03 1.24e-08  5.79e+04    50s
+   4  -1.97897466e+06  2.02635492e+10  1.82e+03 6.96e-09  3.30e+04    51s
+   5  -1.42969167e+06  1.18097337e+10  1.37e+03 3.71e-09  1.90e+04    51s
+   6  -3.83508259e+04  4.03311709e+09  1.95e+02 2.56e-09  4.65e+03    51s
+   7   1.74275672e+05  1.12435419e+08  1.12e+01 6.69e-10  1.41e+02    51s
+   8   2.02795962e+05  1.41481184e+07  1.78e+00 1.82e-10  1.61e+01    51s
+   9   2.11743660e+05  2.47835084e+06  1.68e-01 4.27e-11  2.24e+00    52s
+  10   2.13092080e+05  3.20481659e+05  1.57e-13 7.50e-12  1.04e-01    52s
+  11   2.13709599e+05  2.75576047e+05  1.16e-13 4.21e-12  5.98e-02    52s
+
+Barrier performed 11 iterations in 51.81 seconds (101.09 work units)
+Barrier solve interrupted - model solved by another algorithm
+
+Concurrent spin time: 0.93s (can be avoided by choosing Method=3)
+
+Solved with dual simplex
+
+Root relaxation: objective 2.194016e+05, 2101 iterations, 3.74 seconds (3.63 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 219401.622    0  378          - 219401.622      -     -   53s
+     0     0 219395.637    0  421          - 219395.637      -     -   86s
+     0     0 219394.345    0  443          - 219394.345      -     -  127s
+     0     0 219394.345    0  439          - 219394.345      -     -  127s
+     0     0 219393.679    0  444          - 219393.679      -     -  131s
+     0     0 219393.679    0  437          - 219393.679      -     -  132s
+     0     0 219393.679    0  577          - 219393.679      -     -  134s
+     0     0 219393.679    0  581          - 219393.679      -     -  135s
+     0     0 219393.679    0  486          - 219393.679      -     -  138s
+     0     0 219393.679    0  370          - 219393.679      -     -  140s
+     0     0 219393.242    0  368          - 219393.242      -     -  140s
+     0     0 219393.227    0  401          - 219393.227      -     -  141s
+     0     0 219392.625    0  448          - 219392.625      -     -  144s
+     0     0 219392.625    0  395          - 219392.625      -     -  146s
+     0     0 219392.625    0  395          - 219392.625      -     -  146s
+     0     0 219391.705    0  517          - 219391.705      -     -  150s
+     0     0 219391.705    0  528          - 219391.705      -     -  151s
+     0     0 219385.958    0  460          - 219385.958      -     -  154s
+     0     0 219385.958    0  439          - 219385.958      -     -  172s
+     0     0 219385.683    0  553          - 219385.683      -     -  175s
+     0     0 219385.683    0  539          - 219385.683      -     -  183s
+     0     0 219382.778    0  508          - 219382.778      -     -  187s
+     0     0 219382.778    0  525          - 219382.778      -     -  189s
+     0     0 219382.722    0  571          - 219382.722      -     -  193s
+     0     0 219382.722    0  578          - 219382.722      -     -  201s
+     0     0 219379.564    0  549          - 219379.564      -     -  204s
+     0     0 219379.564    0  548          - 219379.564      -     -  205s
+     0     0 219379.564    0  547          - 219379.564      -     -  205s
+     0     0 219379.564    0  521          - 219379.564      -     -  206s
+     0     0 219378.346    0  585          - 219378.346      -     -  209s
+     0     0 219378.346    0  581          - 219378.346      -     -  209s
+     0     0 219378.346    0  551          - 219378.346      -     -  210s
+     0     0 219377.097    0  575          - 219377.097      -     -  213s
+     0     0 219377.097    0  559          - 219377.097      -     -  213s
+     0     0 219377.097    0  558          - 219377.097      -     -  213s
+     0     0 219376.983    0  647          - 219376.983      -     -  215s
+     0     0 219376.983    0  606          - 219376.983      -     -  215s
+     0     0 219376.799    0  578          - 219376.799      -     -  219s
+     0     0 219376.799    0  577          - 219376.799      -     -  219s
+     0     0 219376.799    0  577          - 219376.799      -     -  219s
+     0     0 219376.799    0  621          - 219376.799      -     -  227s
+     0     0 219376.799    0  617          - 219376.799      -     -  227s
+     0     0 219367.374    0  555          - 219367.374      -     -  230s
+     0     0 219367.374    0  551          - 219367.374      -     -  230s
+     0     0 219367.374    0  547          - 219367.374      -     -  231s
+     0     0 219367.308    0  569          - 219367.308      -     -  233s
+     0     0 219367.308    0  568          - 219367.308      -     -  233s
+     0     0 219367.308    0  551          - 219367.308      -     -  234s
+     0     0 219367.308    0  600          - 219367.308      -     -  237s
+     0     0 219367.308    0  599          - 219367.308      -     -  237s
+     0     0 219367.308    0  600          - 219367.308      -     -  237s
+     0     0 219367.308    0  590          - 219367.308      -     -  237s
+     0     0 219367.308    0  600          - 219367.308      -     -  238s
+     0     0 219367.208    0  619          - 219367.208      -     -  240s
+     0     0 219367.208    0  381          - 219367.208      -     -  242s
+     0     0 219367.061    0  402          - 219367.061      -     -  243s
+     0     0 219367.061    0  403          - 219367.061      -     -  243s
+     0     0 219366.738    0  487          - 219366.738      -     -  248s
+     0     0 219366.738    0  478          - 219366.738      -     -  248s
+     0     0 219366.630    0  512          - 219366.630      -     -  250s
+     0     0 219366.538    0  525          - 219366.538      -     -  250s
+     0     0 219366.538    0  526          - 219366.538      -     -  251s
+     0     0 219363.677    0  458          - 219363.677      -     -  254s
+     0     0 219363.677    0  460          - 219363.677      -     -  262s
+     0     0 219363.677    0  460          - 219363.677      -     -  262s
+     0     0 219362.593    0  589          - 219362.593      -     -  266s
+     0     0 219362.593    0  621          - 219362.593      -     -  266s
+     0     0 219362.593    0  571          - 219362.593      -     -  266s
+     0     0 219361.846    0  582          - 219361.846      -     -  267s
+     0     0 219361.846    0  567          - 219361.846      -     -  268s
+     0     0 219353.205    0  603          - 219353.205      -     -  271s
+     0     0 219353.205    0  599          - 219353.205      -     -  271s
+     0     0 219353.205    0  616          - 219353.205      -     -  272s
+     0     0 219353.205    0  615          - 219353.205      -     -  272s
+     0     0 219350.683    0  505          - 219350.683      -     -  275s
+     0     0 219350.669    0  601          - 219350.669      -     -  277s
+     0     0 219350.662    0  548          - 219350.662      -     -  280s
+     0     0 219350.653    0  592          - 219350.653      -     -  282s
+     0     0 219350.409    0  619          - 219350.409      -     -  285s
+     0     0 219350.409    0  619          - 219350.409      -     -  291s
+     0     0 219350.409    0  470          - 219350.409      -     -  293s
+     0     2 219350.409    0  466          - 219350.409      -     -  357s
+     7    16 219350.122    3  457          - 219350.180      -  69.4  361s
+    15    32 219349.729    4  533          - 219350.180      -  80.3  368s
+    31    52 219349.227    5  509          - 219349.788      -   174  375s
+    51    72 219349.121    6  539          - 219349.788      -   121  390s
+    71   110 219348.531    7  556          - 219349.788      -   112  413s
+   109   512 219349.121    7  535          - 219349.788      -  86.6  453s
+
+Cutting planes:
+  Learned: 3
+  Gomory: 32
+  Lift-and-project: 1
+  Cover: 51
+  Implied bound: 109
+  Clique: 1
+  MIR: 312
+  StrongCG: 1
+  Zero half: 76
+  RLT: 31
+  Relax-and-lift: 399
+  PSD: 4
+
+Explored 511 nodes (45062 simplex iterations) in 490.52 seconds (671.24 work units)
+Thread count was 20 (of 20 available processors)
+
+Solution count 0
+
+Solve interrupted (error code 10001)
+Best objective -, best bound 2.193497879087e+05, gap -
+
+=================================================================
+GUROBI ERROR 10001: Out of memory
+Instance: n100_inst2  |  Runtime: 490.7 s  |  NodeCount: 511  |  Threads(default): 0
+=================================================================
+Çözüm bulunamadı (Out of memory).

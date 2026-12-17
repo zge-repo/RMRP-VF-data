@@ -1,0 +1,41 @@
+=================================================================
+DECOMPOSITION MATHEURISTIC
+=================================================================
+Instance: case_v8_v3_b300  nodes 55 (11 HR)  V_max=3  B=300
+
+--- Phase I: clustering and assignment ---
+  HR clusters (2): [[28, 5, 38, 8, 7, 9, 10, 46], [4, 3, 1]]
+  UAV 1: HR [28, 5, 38, 8, 7, 9, 10, 46]  (24 copies), STD candidates 12
+  UAV 2: HR [4, 3, 1]  (9 copies), STD candidates 12
+  UAV 3: HR []  (0 copies), STD candidates 0
+
+--- Phase II: sequential exact subproblems ---
+Set parameter Username
+Academic license - for non-commercial use only - expires 2027-09-28
+  UAV 1: 29 visits, HR nodes [28, 5, 38, 8, 7, 9, 10, 46], dist 196.6
+  UAV 2: 20 visits, HR nodes [4, 3, 1], dist 200.0
+  Phase II objective 143603.4 (feasible=True, HR full-K 11/11, covered 45/55, 23.9s)
+
+--- Phase III: exact pairwise re-optimisation ---
+  start objective 143603.4
+  pass 1: UAV pair (2,3) re-optimised: 143603.4 -> 147629.3  [85s]
+  pass 2: UAV pair (2,3) re-optimised: 147629.3 -> 152546.0  [180s]
+  pass 3: UAV pair (2,3) re-optimised: 152546.0 -> 153559.5  [350s]
+  Phase III done: 4 pass(es), 448.5s, objective 153559.5
+
+=================================================================
+RESULTS
+=================================================================
+  UAV 1: Depot -> N38 -> N8 -> N7 -> N10 -> N9 -> N46 -> N28 -> N5 -> N30 -> N38 -> N8 -> N7 -> N10 -> N9 -> N43 -> N46 -> N28 -> N5 -> N38 -> N8 -> N7 -> N49 -> N10 -> N9 -> N40 -> N46 -> N5 -> N28 -> N22 -> Depot  | dist=196.6
+  UAV 2: Depot -> N32 -> Depot  | dist=22.7
+  UAV 3: Depot -> N17 -> N1 -> N3 -> N4 -> N26 -> N27 -> N24 -> N25 -> N19 -> N11 -> N12 -> N2 -> N1 -> N21 -> N3 -> N4 -> N33 -> N31 -> N1 -> N3 -> N4 -> N44 -> N51 -> Depot  | dist=221.2
+    HR full-K      : 11/11
+    Coverage       : 55/55
+    Visited        : 31/55
+    Visit reward   : 99000.0
+    Coverage reward: 55000.0
+    Distance penalty: 440.5
+    Phase II objective : 143603.4  (23.9s)
+    Net objective  : 153559.5
+
+    Total time: 472.3s

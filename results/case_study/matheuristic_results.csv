@@ -1,0 +1,2 @@
+Instance,Timestamp,Objective,PhaseII_Objective,Active_Drones,V_max,B,Nodes_Visited,Nodes_Covered,Total_Nodes,HR_full_K,Visit_Reward,Coverage_Reward,Distance_Penalty,PhaseII_Time_s,Solve_Time_s,Phase3
+koyceğız_ula_forest_v8,20261204_100600,153464.37,143603.37,2,6,300,27,55,55,11/11,99000.0,55000.0,535.6,23.7,671.3,Yes

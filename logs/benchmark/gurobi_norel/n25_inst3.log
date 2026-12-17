@@ -1,0 +1,141 @@
+
+=================================================================
+Instance : n25_inst3
+Nodes    : 25 task  (5 HR + 20 STD)
+Depot    : Node 1
+=================================================================
+B=300  V_max=4  v=2.0  s=2.0  ε=15.0  R=5.0
+High-Risk IDs: [5, 8, 9, 24, 25]
+
+Sanal node sayısı : 56  (depot dahil)
+Ziyaret değişkeni : 55
+Arc sayısı        : 3010
+Set parameter Username
+Academic license - for non-commercial use only - expires 2027-09-28
+Set parameter TimeLimit to value 3600
+Set parameter OutputFlag to value 1
+Set parameter MIPFocus to value 1
+Set parameter Heuristics to value 0.8
+Set parameter NoRelHeurTime to value 600
+Set parameter MIPGap to value 0.04
+Set parameter Presolve to value 2
+Set parameter MemLimit to value 28
+
+Model çözülüyor... (TimeLimit=3600.0s, MemLimit=28.0 GB)
+
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Ubuntu 26.04.1 LTS")
+
+CPU model: 13th Gen Intel(R) Core(TM) i5-13600K, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 20 threads
+
+Non-default parameters:
+TimeLimit  3600
+MemLimit  28
+MIPGap  0.04
+Heuristics  0.8
+MIPFocus  1
+NoRelHeurTime  600
+Presolve  2
+
+Optimize a model with 24492 rows, 12402 columns and 96564 nonzeros (Max)
+Model fingerprint: 0x8b1c9c77
+Model has 12080 linear objective coefficients
+Variable types: 56 continuous, 12346 integer (12346 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 3e+02]
+  Objective range  [2e+00, 3e+03]
+  Bounds range     [1e+00, 3e+02]
+  RHS range        [1e+00, 6e+02]
+
+Found heuristic solution: objective 22732.683689
+Presolve removed 2397 rows and 1176 columns
+Presolve time: 3.94s
+Presolved: 22095 rows, 11226 columns, 284049 nonzeros
+Variable types: 55 continuous, 11171 integer (11115 binary)
+Starting NoRel heuristic
+Found heuristic solution: objective 23697.043390
+Found heuristic solution: objective 24669.438136
+Found heuristic solution: objective 24707.408965
+Found heuristic solution: objective 27692.166520
+Found heuristic solution: objective 30616.757048
+Found heuristic solution: objective 36593.475358
+Found heuristic solution: objective 37510.390264
+Found heuristic solution: objective 41484.417767
+Found heuristic solution: objective 42430.669957
+Found heuristic solution: objective 48346.613910
+Found heuristic solution: objective 51235.282369
+Found heuristic solution: objective 51258.320122
+Found heuristic solution: objective 51261.191845
+Found heuristic solution: objective 51305.508834
+Found heuristic solution: objective 51324.002183
+Found heuristic solution: objective 51354.945758
+Found heuristic solution: objective 51358.122839
+Found heuristic solution: objective 54176.731084
+Found heuristic solution: objective 54262.806733
+Found heuristic solution: objective 54285.374946
+Found heuristic solution: objective 54306.362657
+Found heuristic solution: objective 60228.681040
+Found heuristic solution: objective 60242.989858
+Found heuristic solution: objective 60250.205179
+Found heuristic solution: objective 60253.120271
+Found heuristic solution: objective 63092.034364
+Found heuristic solution: objective 63140.642412
+Found heuristic solution: objective 63187.953910
+Found heuristic solution: objective 66084.409505
+Elapsed time for NoRel heuristic: 5s (best bound 69649.3)
+Found heuristic solution: objective 66084.766191
+Found heuristic solution: objective 66084.845239
+Found heuristic solution: objective 66094.379975
+Found heuristic solution: objective 66101.521456
+Found heuristic solution: objective 69042.719631
+NoRel heuristic complete
+
+Explored 0 nodes (0 simplex iterations) in 10.79 seconds (10.17 work units)
+Thread count was 20 (of 20 available processors)
+
+Solution count 10: 69042.7 66101.5 66094.4 ... 60253.1
+
+Optimal solution found (tolerance 4.00e-02)
+Best objective 6.904271963121e+04, best bound 6.964933098625e+04, gap 0.8786%
+
+=================================================================
+SONUÇ  |  Obj: 69042.72  |  Gap: 0.88%
+=================================================================
+Aktif drone sayısı: 4
+
+[1] DRONE ROTA VE ZAMAN ÇİZELGESİ:
+  Drone 1: Depo(0.0) -> N25[k1](19.7) -> N15[k1](47.8) -> N25[k2](75.9) -> Depot(95.6)  | dist=175.1
+  Drone 2: Depo(0.0) -> N24[k1](21.0) -> N5[k1](28.6) -> N6[k1](53.4) -> N8[k2](65.2) -> Depot(84.0)  | dist=148.0
+  Drone 3: Depo(0.0) -> N3[k1](7.0) -> N9[k1](11.7) -> N23[k1](28.6) -> N2[k1](49.6) -> N24[k2](77.5) -> N8[k3](113.1) -> N25[k3](135.3) -> Depot(155.0)  | dist=277.9
+  Drone 4: Depo(0.0) -> N8[k1](18.8) -> N11[k1](43.4) -> N16[k1](55.5) -> N9[k2](67.8) -> N5[k2](82.8) -> N4[k1](103.5) -> N9[k3](116.7) -> N24[k3](131.8) -> N5[k3](139.4) -> N7[k1](145.4) -> N26[k1](174.4) -> N18[k1](181.5) -> N13[k1](186.4) -> Depot(206.1)  | dist=356.2
+
+[1b] IDLE-TIME KONTROLÜ:
+  Idle yok - tüm drone'lar sürekli aktif!
+
+[2] PERİYODİK ZİYARET DURUMU:
+  Node   2 (STD, δ=70, K=2):  t=49.6[ilk]
+  Node   3 (STD, δ=70, K=2):  t=7.0[ilk]
+  Node   4 (STD, δ=70, K=2):  t=103.5[ilk]
+  Node   5 (HR, δ=45, K=3):  t=28.6[ilk]  t=82.8[+54.2 ok]  t=139.4[+56.6 ok]
+  Node   6 (STD, δ=70, K=2):  t=53.4[ilk]
+  Node   7 (STD, δ=70, K=2):  t=145.4[ilk]
+  Node   8 (HR, δ=45, K=3):  t=18.8[ilk]  t=65.2[+46.5 ok]  t=113.1[+47.9 ok]
+  Node   9 (HR, δ=45, K=3):  t=11.7[ilk]  t=67.8[+56.1 ok]  t=116.7[+48.8 ok]
+  Node  11 (STD, δ=70, K=2):  t=43.4[ilk]
+  Node  13 (STD, δ=70, K=2):  t=186.4[ilk]
+  Node  15 (STD, δ=70, K=2):  t=47.8[ilk]
+  Node  16 (STD, δ=70, K=2):  t=55.5[ilk]
+  Node  18 (STD, δ=70, K=2):  t=181.5[ilk]
+  Node  23 (STD, δ=70, K=2):  t=28.6[ilk]
+  Node  24 (HR, δ=45, K=3):  t=21.0[ilk]  t=77.5[+56.4 ok]  t=131.8[+54.3 ok]
+  Node  25 (HR, δ=45, K=3):  t=19.7[ilk]  t=75.9[+56.2 ok]  t=135.3[+59.4 ok]
+  Node  26 (STD, δ=70, K=2):  t=174.4[ilk]
+
+[3] KAPSAMA: 25/25 node kapsandı
+    ZİYARET : 17/25 node ziyaret edildi
+
+[4] ÖDÜL DÖKÜMÜ:
+    Ziyaret ödülü  : 45000.0
+    Kapsama ödülü  : 25000.0
+    Mesafe cezası  : 957.3
+    Net obj        : 69042.7

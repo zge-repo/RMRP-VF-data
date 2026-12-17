@@ -1,0 +1,6 @@
+Instance,Timestamp,Method,Objective,Rewarded_HR_visits,HR_full_K,Nodes_Covered,Nodes_Visited,Total_Nodes,Distance,V_max,Time_s,Iterations,Seed
+koyceğız_ula_forest_v8,20261204_100600,VNS-S,153652.01,33,11,55,27,55,348.0,6,63.8,214,1
+koyceğız_ula_forest_v8,20261204_100704,VNS-S,153652.48,33,11,55,26,55,347.5,6,51.4,172,2
+koyceğız_ula_forest_v8,20261204_100756,VNS-S,153655.38,33,11,55,27,55,344.6,6,89.0,324,3
+koyceğız_ula_forest_v8,20261204_100925,VNS-S,153659.12,33,11,55,29,55,340.9,6,85.2,249,4
+koyceğız_ula_forest_v8,20261204_101050,VNS-S,153642.38,33,11,55,32,55,357.6,6,87.9,218,5

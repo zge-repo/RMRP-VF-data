@@ -1,0 +1,141 @@
+
+=================================================================
+Instance : n100_inst1
+Nodes    : 100 task  (20 HR + 80 STD)
+Depot    : Node 1
+=================================================================
+B=300  V_max=7  v=2.0  s=2.0  ε=15.0  R=5.0
+High-Risk IDs: [13, 14, 16, 19, 20, 32, 36, 40, 54, 55, 61, 71, 72, 81, 83, 91, 98, 99, 100, 101]
+
+Sanal node sayısı : 201  (depot dahil)
+Ziyaret değişkeni : 200
+Arc sayısı        : 40000
+Set parameter Username
+Academic license - for non-commercial use only - expires 2027-09-28
+Set parameter TimeLimit to value 3600
+Set parameter OutputFlag to value 1
+Set parameter NoRelHeurTime to value 0
+Set parameter MemLimit to value 28
+
+Model çözülüyor... (TimeLimit=3600.0s, MemLimit=28.0 GB)
+
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Ubuntu 26.04.1 LTS")
+
+CPU model: 13th Gen Intel(R) Core(TM) i5-13600K, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 20 threads
+
+Non-default parameters:
+TimeLimit  3600
+MemLimit  28
+
+Optimize a model with 562061 rows, 281910 columns and 2240691 nonzeros (Max)
+Model fingerprint: 0x25ad854e
+Model has 280140 linear objective coefficients
+Variable types: 201 continuous, 281709 integer (281709 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 3e+02]
+  Objective range  [1e+00, 3e+03]
+  Bounds range     [1e+00, 3e+02]
+  RHS range        [1e+00, 6e+02]
+
+Presolve removed 2994 rows and 951 columns (presolve time = 5s)...
+Presolve removed 2994 rows and 951 columns (presolve time = 10s)...
+Presolve removed 2994 rows and 951 columns (presolve time = 15s)...
+Presolve removed 2994 rows and 951 columns (presolve time = 20s)...
+Presolve removed 2994 rows and 951 columns (presolve time = 37s)...
+Presolve removed 2994 rows and 951 columns (presolve time = 42s)...
+Presolve removed 2994 rows and 951 columns (presolve time = 48s)...
+Presolve removed 2994 rows and 22347 columns (presolve time = 56s)...
+Presolve removed 43635 rows and 22347 columns
+Presolve time: 57.20s
+Presolved: 518426 rows, 259563 columns, 2062367 nonzeros
+Variable types: 200 continuous, 259363 integer (259363 binary)
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Root barrier log...
+
+Ordering time: 0.60s
+
+Barrier statistics:
+ Dense cols : 200
+ AA' NZ     : 2.575e+06
+ Factor NZ  : 6.809e+06 (roughly 400 MB of memory)
+ Factor Ops : 7.202e+09 (less than 1 second per iteration)
+ Threads    : 17
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0  -1.12905948e+08  1.51140348e+10  7.97e+04 1.35e+02  7.64e+05    61s
+   1  -9.62338293e+07  1.89570557e+10  6.16e+04 2.56e+02  5.94e+05    61s
+   2  -2.51059712e+07  2.88894865e+10  1.61e+04 1.66e-11  1.68e+05    61s
+   3  -6.54184782e+06  1.78918131e+10  4.58e+03 7.28e-09  4.71e+04    62s
+   4  -4.02337649e+06  1.33734700e+10  2.83e+03 4.57e-09  2.86e+04    62s
+   5  -1.09582475e+06  4.96000862e+09  8.65e+02 2.94e-09  8.01e+03    62s
+   6  -3.27887218e+04  3.36341258e+08  1.50e+02 9.45e-10  7.20e+02    62s
+   7   1.91435835e+05  2.28767977e+07  1.27e+00 7.64e-10  2.50e+01    62s
+   8   2.05037374e+05  3.74076691e+06  2.57e-01 8.73e-11  3.51e+00    63s
+
+Barrier performed 8 iterations in 62.58 seconds (141.37 work units)
+Barrier solve interrupted - model solved by another algorithm
+
+Concurrent spin time: 0.75s (can be avoided by choosing Method=3)
+
+Solved with dual simplex
+
+Root relaxation: objective 2.197252e+05, 1160 iterations, 3.20 seconds (3.03 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 219725.212    0  322          - 219725.212      -     -   63s
+     0     0 219725.212    0  322          - 219725.212      -     -   96s
+     0     0 219725.212    0  320          - 219725.212      -     -  111s
+     0     0 219725.212    0  325          - 219725.212      -     -  114s
+     0     0 219725.212    0  321          - 219725.212      -     -  115s
+     0     0 219725.212    0  321          - 219725.212      -     -  117s
+     0     0 219725.212    0  320          - 219725.212      -     -  121s
+     0     0 219725.212    0  313          - 219725.212      -     -  122s
+     0     0 219724.849    0  312          - 219724.849      -     -  134s
+     0     0 219724.849    0  312          - 219724.849      -     -  134s
+     0     0 219724.849    0  357          - 219724.849      -     -  138s
+     0     0 219724.849    0  325          - 219724.849      -     -  139s
+     0     0 219724.849    0  329          - 219724.849      -     -  144s
+     0     0 219724.849    0  322          - 219724.849      -     -  147s
+     0     0 219724.849    0  322          - 219724.849      -     -  155s
+     0     0 219724.849    0  322          - 219724.849      -     -  155s
+     0     2 219714.282    0  322          - 219714.282      -     -  213s
+     7    16 219714.282    3  345          - 219714.282      -  91.7  219s
+    15    32 219714.282    4  373          - 219714.282      -  96.5  224s
+    31    52 219714.282    5  438          - 219714.282      -   118  231s
+    51   108 219714.282    6  401          - 219714.282      -   140  245s
+   107   267 219714.282    7  387          - 219714.282      -  80.0  275s
+   266   802 219714.282    7  387          - 219714.282      -  41.0  314s
+
+Cutting planes:
+  Learned: 7
+  Gomory: 25
+  Lift-and-project: 2
+  Cover: 22
+  Implied bound: 230
+  MIR: 2249
+  Zero half: 97
+  RLT: 55
+  Relax-and-lift: 1759
+  BQP: 1
+  PSD: 7
+
+Explored 801 nodes (26335 simplex iterations) in 353.70 seconds (529.76 work units)
+Thread count was 20 (of 20 available processors)
+
+Solution count 0
+
+Solve interrupted (error code 10001)
+Best objective -, best bound 2.197142816342e+05, gap -
+
+=================================================================
+GUROBI ERROR 10001: Out of memory
+Instance: n100_inst1  |  Runtime: 353.9 s  |  NodeCount: 801  |  Threads(default): 0
+=================================================================
+Çözüm bulunamadı (Out of memory).

@@ -1,0 +1,173 @@
+
+=================================================================
+Instance : n100_inst6
+Nodes    : 100 task  (20 HR + 80 STD)
+Depot    : Node 1
+=================================================================
+B=300  V_max=7  v=2.0  s=2.0  ε=15.0  R=5.0
+High-Risk IDs: [5, 16, 20, 21, 24, 25, 36, 39, 40, 43, 44, 47, 50, 53, 55, 66, 67, 68, 72, 87]
+
+Sanal node sayısı : 201  (depot dahil)
+Ziyaret değişkeni : 200
+Arc sayısı        : 40000
+Set parameter Username
+Academic license - for non-commercial use only - expires 2027-09-28
+Set parameter TimeLimit to value 3600
+Set parameter OutputFlag to value 1
+Set parameter NoRelHeurTime to value 0
+Set parameter MemLimit to value 28
+
+Model çözülüyor... (TimeLimit=3600.0s, MemLimit=28.0 GB)
+
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Ubuntu 26.04.1 LTS")
+
+CPU model: 13th Gen Intel(R) Core(TM) i5-13600K, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 20 threads
+
+Non-default parameters:
+TimeLimit  3600
+MemLimit  28
+
+Optimize a model with 562061 rows, 281910 columns and 2240235 nonzeros (Max)
+Model fingerprint: 0x06e3420d
+Model has 280140 linear objective coefficients
+Variable types: 201 continuous, 281709 integer (281709 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 3e+02]
+  Objective range  [1e+00, 3e+03]
+  Bounds range     [1e+00, 3e+02]
+  RHS range        [1e+00, 6e+02]
+
+Presolve removed 1451 rows and 142 columns (presolve time = 5s)...
+Presolve removed 1451 rows and 142 columns (presolve time = 10s)...
+Presolve removed 1451 rows and 142 columns (presolve time = 15s)...
+Presolve removed 1451 rows and 142 columns (presolve time = 20s)...
+Presolve removed 1451 rows and 142 columns (presolve time = 32s)...
+Presolve removed 1451 rows and 22739 columns (presolve time = 40s)...
+Presolve removed 44508 rows and 22739 columns
+Presolve time: 41.88s
+Presolved: 517553 rows, 259171 columns, 2058962 nonzeros
+Variable types: 200 continuous, 258971 integer (258971 binary)
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Root barrier log...
+
+Ordering time: 0.55s
+
+Barrier statistics:
+ Dense cols : 200
+ AA' NZ     : 2.570e+06
+ Factor NZ  : 6.776e+06 (roughly 400 MB of memory)
+ Factor Ops : 7.090e+09 (less than 1 second per iteration)
+ Threads    : 17
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0  -1.55514573e+08  1.56990993e+10  1.37e+05 1.78e+02  1.34e+06    46s
+   1  -1.44605807e+08  1.80202221e+10  1.15e+05 6.58e+02  1.14e+06    46s
+   2  -7.50362565e+07  3.22640123e+10  6.06e+04 2.18e-11  6.18e+05    46s
+   3  -3.48276393e+06  2.96875234e+10  3.12e+03 1.45e-08  5.79e+04    46s
+   4  -1.95745607e+06  2.02466966e+10  1.82e+03 7.69e-09  3.30e+04    47s
+   5  -1.41344328e+06  1.18083675e+10  1.37e+03 4.00e-09  1.90e+04    47s
+   6  -3.68405875e+04  4.02894569e+09  1.95e+02 1.41e-09  4.65e+03    47s
+   7   1.74021787e+05  1.12458001e+08  1.13e+01 3.36e-10  1.41e+02    47s
+   8   2.02724225e+05  1.42277158e+07  1.81e+00 4.51e-10  1.62e+01    47s
+   9   2.11616027e+05  2.53042481e+06  1.96e-01 4.00e-11  2.31e+00    47s
+  10   2.13105340e+05  3.32328778e+05  1.42e-13 5.34e-12  1.15e-01    48s
+  11   2.13700414e+05  2.72572196e+05  1.44e-13 2.50e-12  5.70e-02    48s
+  12   2.14138331e+05  2.54174099e+05  5.68e-14 1.71e-12  3.88e-02    48s
+  13   2.15324153e+05  2.34255102e+05  1.28e-13 6.82e-13  1.83e-02    48s
+
+Barrier performed 13 iterations in 48.07 seconds (98.30 work units)
+Barrier solve interrupted - model solved by another algorithm
+
+Concurrent spin time: 1.23s (can be avoided by choosing Method=3)
+
+Solved with dual simplex
+
+Root relaxation: objective 2.193684e+05, 2227 iterations, 4.09 seconds (3.80 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 219368.375    0  370          - 219368.375      -     -   49s
+     0     0 219368.375    0  368          - 219368.375      -     -   49s
+     0     0 219362.985    0  511          - 219362.985      -     -   90s
+     0     0 219362.985    0  507          - 219362.985      -     -  104s
+     0     0 219362.319    0  412          - 219362.319      -     -  109s
+     0     0 219362.319    0  410          - 219362.319      -     -  116s
+     0     0 219362.319    0  447          - 219362.319      -     -  119s
+     0     0 219362.319    0  447          - 219362.319      -     -  119s
+     0     0 219362.319    0  481          - 219362.319      -     -  148s
+     0     0 219362.319    0  479          - 219362.319      -     -  151s
+     0     0 219362.319    0  323          - 219362.319      -     -  152s
+     0     0 219362.319    0  323          - 219362.319      -     -  157s
+     0     0 219362.005    0  441          - 219362.005      -     -  162s
+     0     0 219362.005    0  321          - 219362.005      -     -  164s
+     0     0 219362.005    0  460          - 219362.005      -     -  170s
+     0     0 219361.376    0  520          - 219361.376      -     -  174s
+     0     0 219361.376    0  536          - 219361.376      -     -  185s
+     0     0 219360.906    0  495          - 219360.906      -     -  189s
+     0     0 219360.473    0  568          - 219360.473      -     -  195s
+     0     0 219360.473    0  623          - 219360.473      -     -  195s
+     0     0 219359.837    0  580          - 219359.837      -     -  198s
+     0     0 219356.151    0  723          - 219356.151      -     -  211s
+     0     0 219356.151    0  717          - 219356.151      -     -  211s
+     0     0 219356.034    0  620          - 219356.034      -     -  212s
+     0     0 219356.034    0  578          - 219356.034      -     -  213s
+     0     0 219355.060    0  482          - 219355.060      -     -  217s
+     0     0 219355.060    0  464          - 219355.060      -     -  218s
+     0     0 219355.060    0  474          - 219355.060      -     -  218s
+     0     0 219354.909    0  621          - 219354.909      -     -  222s
+     0     0 219354.909    0  460          - 219354.909      -     -  223s
+     0     0 219353.761    0  513          - 219353.761      -     -  225s
+     0     0 219353.761    0  501          - 219353.761      -     -  225s
+     0     0 219353.761    0  486          - 219353.761      -     -  226s
+     0     0 219349.838    0  460          - 219349.838      -     -  229s
+     0     0 219349.838    0  442          - 219349.838      -     -  229s
+     0     0 219349.799    0  488          - 219349.799      -     -  232s
+     0     0 219349.799    0  488          - 219349.799      -     -  232s
+     0     0 219349.799    0  464          - 219349.799      -     -  234s
+     0     0 219349.525    0  475          - 219349.525      -     -  236s
+     0     0 219349.520    0  455          - 219349.520      -     -  238s
+     0     0 219349.457    0  556          - 219349.457      -     -  240s
+     0     0 219349.457    0  556          - 219349.457      -     -  245s
+     0     0 219349.457    0  363          - 219349.457      -     -  246s
+     0     2 219344.947    0  363          - 219344.947      -     -  324s
+     3     8 219344.947    2  382          - 219344.947      -  70.0  326s
+    31    52 219344.947    5  460          - 219344.947      -   103  331s
+    51   124 219344.947    6  496          - 219344.947      -  90.3  335s
+   123   144 219344.947    9  490          - 219344.947      -  54.1  342s
+   143   164 219344.947   10  488          - 219344.947      -  47.2  353s
+   163   184 219344.947   10  474          - 219344.947      -  42.8  372s
+   183   204 219344.947   11  494          - 219344.947      -  40.1  392s
+   203   236 219344.947   12  496          - 219344.947      -  38.0  424s
+
+Cutting planes:
+  Learned: 3
+  Gomory: 29
+  Lift-and-project: 1
+  Cover: 25
+  Implied bound: 116
+  Clique: 4
+  MIR: 4511
+  Zero half: 62
+  RLT: 47
+  Relax-and-lift: 355
+  PSD: 8
+
+Explored 235 nodes (28346 simplex iterations) in 470.92 seconds (658.40 work units)
+Thread count was 20 (of 20 available processors)
+
+Solution count 0
+
+Solve interrupted (error code 10001)
+Best objective -, best bound 2.193449469088e+05, gap -
+
+=================================================================
+GUROBI ERROR 10001: Out of memory
+Instance: n100_inst6  |  Runtime: 471.1 s  |  NodeCount: 235  |  Threads(default): 0
+=================================================================
+Çözüm bulunamadı (Out of memory).
