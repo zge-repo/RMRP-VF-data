@@ -1,6 +1,6 @@
 # RMRP-VF: instances, results and logs
 
-Data supporting the paper "Persistent Multi-UAV Forest Surveillance for Wildfire Detection: Modelling, Optimisation, and a Case Study".
+Data that support the associated manuscript.
 
 ## Contents
 
